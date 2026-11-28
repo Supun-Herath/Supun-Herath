@@ -32,13 +32,6 @@
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
 ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white)
 
-### 📂 PROJECTS
-
-[![Repositories](https://img.shields.io/badge/EXPLORE_MY_PROJECTS-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Supun-Herath?tab=repositories)
-
-### 📊 GITHUB STATS
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Supun-Herath&show_icons=true&hide_border=true&theme=tokyonight" />
 
 ### 🤝 CONNECT
 
