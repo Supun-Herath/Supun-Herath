@@ -36,6 +36,8 @@ status   : Always curious, always learning
 
 ---
 
+> Personal Travel Blog: Coming Soon
+
 ## 🎯 Areas of Interest
 
 | 🔐 Domain | 📖 What I'm Exploring |
